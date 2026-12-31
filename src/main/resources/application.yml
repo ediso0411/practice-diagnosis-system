@@ -1,0 +1,57 @@
+server:
+  # 8080 被本机其他 Java 进程占用，本项目默认使用 8081
+  port: 8081
+
+spring:
+  application:
+    name: practice-diagnosis-system
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/practice_diagnosis?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true
+    username: root
+    password: 123456
+  jackson:
+    time-zone: Asia/Shanghai
+    default-property-inclusion: always
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.slf4j.Slf4jImpl
+  global-config:
+    db-config:
+      id-type: auto
+
+# 业务配置
+app:
+  jwt:
+    # 生产环境请修改为随机密钥（至少 32 位）
+    secret: practice-diagnosis-system-jwt-secret-key-2026-change-me
+    expire-hours: 72
+  diagnosis:
+    # 时间衰减半衰期（天）
+    half-life-days: 30
+    # 薄弱知识点掌握度阈值（0~100）
+    weak-threshold: 60
+    # 近 N 次正确率阈值
+    recent-window: 3
+    recent-accuracy-threshold: 0.5
+    # 最少答题样本数，少于该值标记为"数据不足"
+    min-samples: 3
+  practice:
+    # 每题满分
+    question-score: 10
+    # 每题默认作答时间（秒）
+    seconds-per-question: 90
+    # 单次练习最大题量
+    max-count: 50
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+  api-docs:
+    path: /v3/api-docs
+
+logging:
+  level:
+    com.ediso.practice: info
