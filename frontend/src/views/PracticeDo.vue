@@ -594,7 +594,7 @@ onBeforeUnmount(() => {
   display: flex;
   align-items: baseline;
   gap: 2px;
-  color: #409eff;
+  color: var(--el-color-primary);
 }
 
 .q-index {
@@ -648,13 +648,13 @@ onBeforeUnmount(() => {
 }
 
 .choice-item:hover {
-  border-color: #b3d8ff;
-  background: #f5f9ff;
+  border-color: #b7e3cd;
+  background: #f5fbf8;
 }
 
 .choice-item.is-checked {
-  border-color: #409eff;
-  background: #ecf5ff;
+  border-color: var(--el-color-primary);
+  background: #e7f6ef;
 }
 
 .choice-item :deep(.el-radio__input),
@@ -678,7 +678,7 @@ onBeforeUnmount(() => {
 }
 
 .choice-letter {
-  color: #409eff;
+  color: var(--el-color-primary);
   margin-right: 4px;
 }
 
@@ -717,8 +717,8 @@ onBeforeUnmount(() => {
   gap: 8px;
   padding: 12px 14px;
   border-radius: 10px;
-  background: linear-gradient(120deg, #ecf5ff 0%, #f0f9ff 100%);
-  color: #409eff;
+  background: linear-gradient(120deg, #e7f6ef 0%, #f0faf5 100%);
+  color: var(--el-color-primary);
   margin-bottom: 16px;
 }
 
@@ -774,23 +774,23 @@ onBeforeUnmount(() => {
 }
 
 .sheet-cell:hover {
-  border-color: #409eff;
-  color: #409eff;
+  border-color: var(--el-color-primary);
+  color: var(--el-color-primary);
 }
 
 .sheet-cell.is-answered {
-  background: #ecf5ff;
-  border-color: #b3d8ff;
-  color: #409eff;
+  background: #e7f6ef;
+  border-color: #b7e3cd;
+  color: var(--el-color-primary);
   font-weight: 600;
 }
 
 .sheet-cell.is-current {
-  background: #409eff;
-  border-color: #409eff;
+  background: var(--el-color-primary);
+  border-color: var(--el-color-primary);
   color: #ffffff;
   font-weight: 600;
-  box-shadow: 0 3px 8px rgba(64, 158, 255, 0.35);
+  box-shadow: 0 3px 8px rgba(16, 163, 90, 0.35);
 }
 
 .sheet-legend {
@@ -818,13 +818,13 @@ onBeforeUnmount(() => {
 }
 
 .dot.answered {
-  background: #ecf5ff;
-  border-color: #b3d8ff;
+  background: #e7f6ef;
+  border-color: #b7e3cd;
 }
 
 .dot.current {
-  background: #409eff;
-  border-color: #409eff;
+  background: var(--el-color-primary);
+  border-color: var(--el-color-primary);
 }
 
 .submit-btn {

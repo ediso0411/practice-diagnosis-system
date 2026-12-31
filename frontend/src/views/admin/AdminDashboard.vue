@@ -80,7 +80,7 @@ const statCards = computed(() => {
       label: '用户数',
       value: Number(data.userCount) || 0,
       icon: 'UserFilled',
-      bg: 'linear-gradient(135deg, #409eff, #36cfc9)'
+      bg: 'linear-gradient(135deg, #10a35a, #36cfc9)'
     },
     {
       key: 'questionCount',
@@ -158,12 +158,12 @@ function renderTrendChart() {
           symbol: 'circle',
           symbolSize: 7,
           data: practiceData,
-          itemStyle: { color: '#409eff' },
-          lineStyle: { width: 3, color: '#409eff' },
+          itemStyle: { color: '#10a35a' },
+          lineStyle: { width: 3, color: '#10a35a' },
           areaStyle: {
             color: new echarts.graphic.LinearGradient(0, 0, 0, 1, [
-              { offset: 0, color: 'rgba(64, 158, 255, 0.28)' },
-              { offset: 1, color: 'rgba(64, 158, 255, 0.02)' }
+              { offset: 0, color: 'rgba(16, 163, 90, 0.28)' },
+              { offset: 1, color: 'rgba(16, 163, 90, 0.02)' }
             ])
           }
         },
@@ -256,8 +256,8 @@ function renderSubjectChart() {
           itemStyle: {
             borderRadius: [6, 6, 0, 0],
             color: new echarts.graphic.LinearGradient(0, 0, 0, 1, [
-              { offset: 0, color: '#409eff' },
-              { offset: 1, color: '#79bbff' }
+              { offset: 0, color: '#10a35a' },
+              { offset: 1, color: '#58bf8c' }
             ])
           }
         },

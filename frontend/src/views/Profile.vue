@@ -253,7 +253,7 @@ onMounted(() => {
 }
 
 .user-avatar {
-  background: linear-gradient(135deg, #409eff, #36cfc9);
+  background: linear-gradient(135deg, #10a35a, #36cfc9);
   color: #ffffff;
   font-size: 28px;
   font-weight: 700;

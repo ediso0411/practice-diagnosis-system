@@ -18,7 +18,7 @@ const routes = [
         path: 'home',
         name: 'Home',
         component: () => import('@/views/Home.vue'),
-        meta: { title: '首页' }
+        meta: { title: '首页面板' }
       },
       {
         path: 'practice',
@@ -54,7 +54,7 @@ const routes = [
         path: 'diagnosis',
         name: 'Diagnosis',
         component: () => import('@/views/Diagnosis.vue'),
-        meta: { title: '学情诊断' }
+        meta: { title: '学习诊断' }
       },
       {
         path: 'profile',

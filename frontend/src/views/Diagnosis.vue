@@ -2,7 +2,7 @@
   <div class="page">
     <div class="page-header">
       <div>
-        <h2 class="page-title">学情诊断</h2>
+        <h2 class="page-title">学习诊断</h2>
         <div class="page-subtitle">基于练习作答数据，分析各知识点掌握情况并给出个性化学习建议</div>
       </div>
       <div class="header-actions">
@@ -27,7 +27,7 @@
           <el-card class="overview-card">
             <div class="overview-top">
               <span class="overview-label">总体掌握度</span>
-              <div class="overview-icon" style="background: linear-gradient(135deg, #409eff, #36cfc9)">
+              <div class="overview-icon" style="background: linear-gradient(135deg, #10a35a, #36cfc9)">
                 <el-icon :size="20" color="#fff"><DataAnalysis /></el-icon>
               </div>
             </div>
@@ -279,7 +279,7 @@ const weakPoints = computed(() =>
 const hasData = computed(() => !!(overview.value && overview.value.hasData))
 const suggestionText = computed(() => {
   if (overview.value && overview.value.suggestion) return overview.value.suggestion
-  if (!hasData.value) return '暂无足够数据，请先完成一定数量的练习，系统将自动生成学情诊断建议。'
+  if (!hasData.value) return '暂无足够数据，请先完成一定数量的练习，系统将自动生成学习诊断建议。'
   return '当前各知识点掌握情况良好，建议继续保持练习节奏，巩固薄弱知识点。'
 })
 
@@ -338,7 +338,7 @@ function renderRadar() {
         radius: '62%',
         center: ['50%', '54%'],
         axisName: { color: '#606266', fontSize: 12 },
-        splitArea: { areaStyle: { color: ['rgba(64, 158, 255, 0.04)', 'rgba(64, 158, 255, 0.1)'] } },
+        splitArea: { areaStyle: { color: ['rgba(16, 163, 90, 0.04)', 'rgba(16, 163, 90, 0.1)'] } },
         splitLine: { lineStyle: { color: '#e4e7ed' } },
         axisLine: { lineStyle: { color: '#e4e7ed' } }
       },
@@ -351,9 +351,9 @@ function renderRadar() {
             {
               value: values,
               name: '掌握度',
-              itemStyle: { color: '#409eff' },
-              lineStyle: { color: '#409eff', width: 2 },
-              areaStyle: { color: 'rgba(64, 158, 255, 0.3)' }
+              itemStyle: { color: '#10a35a' },
+              lineStyle: { color: '#10a35a', width: 2 },
+              areaStyle: { color: 'rgba(16, 163, 90, 0.3)' }
             }
           ]
         }

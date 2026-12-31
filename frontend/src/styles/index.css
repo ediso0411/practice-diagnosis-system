@@ -1,3 +1,33 @@
+/* ==================== 全局主题变量（绿色系） ==================== */
+:root {
+  /* 主色：绿色（覆盖 Element Plus 默认蓝） */
+  --el-color-primary: #10a35a;
+  --el-color-primary-rgb: 16, 163, 90;
+  --el-color-primary-light-3: #58bf8c;
+  --el-color-primary-light-3-rgb: 88, 191, 140;
+  --el-color-primary-light-5: #88d1ad;
+  --el-color-primary-light-5-rgb: 136, 209, 173;
+  --el-color-primary-light-7: #b7e3cd;
+  --el-color-primary-light-7-rgb: 183, 227, 205;
+  --el-color-primary-light-8: #cfedde;
+  --el-color-primary-light-8-rgb: 207, 237, 222;
+  --el-color-primary-light-9: #e7f6ef;
+  --el-color-primary-light-9-rgb: 231, 246, 239;
+  --el-color-primary-dark-2: #0d8248;
+  --el-color-primary-dark-2-rgb: 13, 130, 72;
+
+  /* 业务主题变量 */
+  --app-bg: #f5f7f6;
+  --app-green: #10a35a;
+  --app-green-soft: #e8f7ef;
+  --app-border: #e9efeb;
+  --app-card-radius: 12px;
+  --app-card-shadow: 0 1px 4px rgba(16, 40, 28, 0.04);
+  --app-text: #1f2d3d;
+  --app-text-secondary: #606266;
+  --app-text-muted: #909399;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -13,7 +43,7 @@ body,
 body {
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB',
     'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif;
-  background-color: #f3f5f9;
+  background-color: var(--app-bg);
   color: #303133;
   -webkit-font-smoothing: antialiased;
 }
@@ -24,9 +54,19 @@ a {
 }
 
 .el-card {
-  border-radius: 10px;
-  border: none;
-  box-shadow: 0 2px 12px rgba(31, 45, 61, 0.06);
+  border-radius: var(--app-card-radius);
+  border: 1px solid var(--app-border);
+  box-shadow: var(--app-card-shadow);
+}
+
+.el-card.is-always-shadow,
+.el-card.is-hover-shadow:focus,
+.el-card.is-hover-shadow:hover {
+  box-shadow: var(--app-card-shadow);
+}
+
+.el-button {
+  --el-button-border-radius: 8px;
 }
 
 .page {
@@ -99,11 +139,11 @@ a {
 }
 
 .text-success {
-  color: #67c23a;
+  color: #10a35a;
 }
 
 .text-primary {
-  color: #409eff;
+  color: var(--el-color-primary);
 }
 
 .pre-wrap {
@@ -146,7 +186,7 @@ a {
   width: 4px;
   height: 15px;
   border-radius: 2px;
-  background: #409eff;
+  background: var(--el-color-primary);
 }
 
 /* 题目选项通用样式（结果页 / 错题本） */
@@ -195,8 +235,8 @@ a {
   margin-top: 12px;
   padding: 10px 14px;
   border-radius: 6px;
-  background: #f4f8ff;
-  border-left: 3px solid #409eff;
+  background: #f1faf5;
+  border-left: 3px solid var(--el-color-primary);
   line-height: 1.7;
   color: #4a5568;
   font-size: 13px;
@@ -204,6 +244,6 @@ a {
 
 .analysis-box .analysis-label {
   font-weight: 600;
-  color: #409eff;
+  color: var(--el-color-primary);
   margin-right: 6px;
 }

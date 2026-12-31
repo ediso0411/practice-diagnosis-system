@@ -26,7 +26,7 @@
       <el-row :gutter="16">
         <el-col :xs="12" :sm="6">
           <el-card class="stat-card">
-            <div class="stat-icon" style="background: linear-gradient(135deg, #409eff, #36cfc9)">
+            <div class="stat-icon" style="background: linear-gradient(135deg, #10a35a, #36cfc9)">
               <el-icon :size="22" color="#fff"><Trophy /></el-icon>
             </div>
             <div class="stat-info">
@@ -249,9 +249,9 @@ onMounted(() => {
   gap: 16px;
   padding: 24px 28px;
   border-radius: 12px;
-  background: linear-gradient(120deg, #2b5876 0%, #3a7bd5 55%, #409eff 100%);
+  background: linear-gradient(120deg, #0b6b3d 0%, #10a35a 55%, #2fc27a 100%);
   color: #ffffff;
-  box-shadow: 0 6px 18px rgba(58, 123, 213, 0.25);
+  box-shadow: 0 6px 18px rgba(16, 163, 90, 0.25);
 }
 
 .hero-title {

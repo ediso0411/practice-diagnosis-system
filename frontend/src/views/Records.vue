@@ -180,6 +180,6 @@ onMounted(() => {
 
 .score-text {
   font-weight: 600;
-  color: #409eff;
+  color: var(--el-color-primary);
 }
 </style>

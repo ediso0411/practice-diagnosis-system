@@ -744,8 +744,8 @@ onMounted(() => {
   width: 26px;
   height: 26px;
   border-radius: 50%;
-  background: #ecf5ff;
-  color: #409eff;
+  background: #e7f6ef;
+  color: #10a35a;
   font-weight: 700;
   font-size: 13px;
   display: flex;

@@ -9,7 +9,7 @@
           <el-icon :size="40" color="#ffffff"><Notebook /></el-icon>
         </div>
         <h1 class="brand-title">在线练习与学习诊断系统</h1>
-        <p class="brand-desc">练测结合 · 错题追踪 · 学情诊断 · 精准提升</p>
+        <p class="brand-desc">练测结合 · 错题追踪 · 学习诊断 · 精准提升</p>
         <ul class="brand-features">
           <li><el-icon><CircleCheckFilled /></el-icon> 多学科、多知识点随机组卷练习</li>
           <li><el-icon><CircleCheckFilled /></el-icon> 自动判分与错题本智能沉淀</li>
@@ -235,7 +235,7 @@ async function handleRegister() {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(135deg, #1f2d3d 0%, #2b5876 55%, #4e4376 100%);
+  background: linear-gradient(135deg, #10241c 0%, #14503a 55%, #0f3d2e 100%);
   overflow: hidden;
   padding: 24px;
 }
@@ -250,7 +250,7 @@ async function handleRegister() {
 .decor-1 {
   width: 420px;
   height: 420px;
-  background: radial-gradient(circle, #409eff 0%, transparent 70%);
+  background: radial-gradient(circle, #10a35a 0%, transparent 70%);
   top: -120px;
   right: -80px;
 }
