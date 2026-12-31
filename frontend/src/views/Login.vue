@@ -8,7 +8,7 @@
         <div class="brand-icon">
           <el-icon :size="40" color="#ffffff"><Notebook /></el-icon>
         </div>
-        <h1 class="brand-title">在线练习与学习诊断系统</h1>
+        <h1 class="brand-title">Banana在线练习系统</h1>
         <p class="brand-desc">练测结合 · 错题追踪 · 学习诊断 · 精准提升</p>
         <ul class="brand-features">
           <li><el-icon><CircleCheckFilled /></el-icon> 多学科、多知识点随机组卷练习</li>

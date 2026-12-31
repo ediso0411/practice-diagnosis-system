@@ -5,7 +5,7 @@
       <div class="header-left">
         <div class="logo" @click="goHome">
           <span class="logo-mark"><span class="logo-mark-inner"></span></span>
-          <span class="logo-text">练习与诊断系统</span>
+          <span class="logo-text">Banana在线练习系统</span>
         </div>
         <el-breadcrumb separator="/" class="header-breadcrumb">
           <el-breadcrumb-item :to="{ path: auth.isAdmin ? '/admin' : '/home' }">

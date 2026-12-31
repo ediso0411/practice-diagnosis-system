@@ -127,7 +127,7 @@ const router = createRouter({
 
 router.beforeEach((to, from, next) => {
   const auth = useAuthStore()
-  document.title = to.meta && to.meta.title ? `${to.meta.title} - 在线练习与学习诊断系统` : '在线练习与学习诊断系统'
+  document.title = to.meta && to.meta.title ? `${to.meta.title} - Banana在线练习系统` : 'Banana在线练习系统'
 
   // 已登录访问登录页 -> 按角色回首页
   if (to.path === '/login') {
